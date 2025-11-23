@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="MyAdventure" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" image="background" translatesAutoresizingMaskIntoConstraints="NO" id="2Uc-7d-rsA">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="949"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="3" id="Nwr-BK-ze5"/>
+                                    <constraint firstAttribute="height" constant="7" id="kcI-Qw-ezB"/>
+                                </constraints>
+                            </imageView>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="SRl-XX-eMT">
+                                <rect key="frame" x="20" y="40" width="353" height="704"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="MyAdventure" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="yBR-we-bUG">
+                                        <rect key="frame" x="0.0" y="0.0" width="353" height="224"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="hpH-V4-7F3">
+                                        <rect key="frame" x="0.0" y="240" width="353" height="224"/>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" title="choice 1" backgroundImage="greenchoice1">
+                                            <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </state>
+                                        <buttonConfiguration key="configuration" style="plain" title="choice 1">
+                                            <backgroundConfiguration key="background" image="greenchoice1"/>
+                                            <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="choiceButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="vYb-oq-2Cr"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" tag="1" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="1GV-Pa-cui">
+                                        <rect key="frame" x="0.0" y="480" width="353" height="224"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="choice 2">
+                                            <backgroundConfiguration key="background" image="greenchoice2"/>
+                                            <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="choiceButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="PXz-6Z-kzs"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" red="0.2274509804" green="0.25490196079999999" blue="0.36470588240000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="SRl-XX-eMT" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" constant="20" id="58E-pp-g4j"/>
+                            <constraint firstAttribute="trailing" secondItem="2Uc-7d-rsA" secondAttribute="trailing" id="8qI-W3-Q7w"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="SRl-XX-eMT" secondAttribute="bottom" constant="40" id="FZN-he-mAj"/>
+                            <constraint firstAttribute="trailing" secondItem="SRl-XX-eMT" secondAttribute="trailing" constant="20" id="Qhq-AR-l8g"/>
+                            <constraint firstItem="2Uc-7d-rsA" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="XiC-jd-Vm3"/>
+                            <constraint firstItem="SRl-XX-eMT" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" constant="40" id="dNy-vr-fWr"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="2Uc-7d-rsA" secondAttribute="bottom" id="uEa-Ew-yqv"/>
+                            <constraint firstItem="2Uc-7d-rsA" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" id="w56-06-CTJ"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="choice1Button" destination="hpH-V4-7F3" id="x5C-FK-sE5"/>
+                        <outlet property="choice2Button" destination="1GV-Pa-cui" id="nQL-z6-vyL"/>
+                        <outlet property="storyLabel" destination="yBR-we-bUG" id="hJe-M8-59D"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="101.5267175572519" y="117.60563380281691"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="background" width="750" height="500"/>
+        <image name="greenchoice1" width="200" height="355.66665649414062"/>
+        <image name="greenchoice2" width="200" height="355.66665649414062"/>
+    </resources>
+</document>
